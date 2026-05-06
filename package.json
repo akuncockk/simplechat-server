@@ -1,0 +1,8 @@
+{
+  "name": "simplechat",
+  "version": "1.0.0",
+  "main": "server_node.js",
+  "scripts": {
+    "start": "node server_node.js"
+  }
+}
